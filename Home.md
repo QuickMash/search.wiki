@@ -1,0 +1,3 @@
+Welcome to the QuickSearch wiki!
+I am trying to create a web browser called QuickSearch. In the future it will have its own database.
+More coming soon...
