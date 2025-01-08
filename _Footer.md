@@ -1,1 +1,1 @@
-2022 QuickMash Studios
+2025 QuickMash Studios
